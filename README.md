@@ -1,7 +1,7 @@
 ## Profile
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sadha19"><img src="https://www.gitskins.com/api/section/hero?username=sadha19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163633925%3Fv%3D4" alt="sadha19 hero visual" /></a>
+  <img src="banner.svg" alt="Sadha Sivam, DevOps and SRE Engineer" width="100%" />
 </p>
 
 **Sadha sivam** : DevOps & SRE engineer
