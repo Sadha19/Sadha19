@@ -1,68 +1,39 @@
-Sadha Sivam · DevOps & Site Reliability Engineer · CKA Certified
+## Profile
 
-About
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sadha19"><img src="https://www.gitskins.com/api/section/hero?username=sadha19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163633925%3Fv%3D4" alt="sadha19 hero visual" /></a>
+</p>
 
-I build and operate reliable infrastructure for distributed systems. My background is in building automation and IoT (5+ years as an Integration Engineer across KNX, Lutron and Control4), and today I run 100 edge servers that communicate with home automation systems at Digivalet.
+**Sadha sivam** · Backend or systems engineer
 
-That shapes how I work: monitoring fleets of remote sites, analyzing application logs to find root causes, and working with development teams to resolve customer-impacting issues quickly.
+## About
 
-🔭 Currently building CloudShop, an end-to-end CI/CD platform on AWS EKS
-☸️ Certified Kubernetes Administrator (CKA)
-🎯 Open to DevOps, SRE and Platform / IoT Platform Engineering roles
-Stack
+Building useful things and learning in public.
 
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+- 👥 **0** followers · **0** following
 
-Thanos Trivy OIDC EKS ECR VPC IAM S3 Route 53 AWS IoT Core MQTT KNX BACnet Modbus
+## Stack
 
-Signals
-<table> <tr><td align="center"><b>CKA</b><br/><sub>certified</sub></td><td align="center"><b>100</b><br/><sub>edge servers managed</sub></td><td align="center"><b>5+ yrs</b><br/><sub>IoT / building automation</sub></td></tr> </table>
-Featured Projects
-🛒 CloudShop: CI/CD on AWS EKS (in progress)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) `Dockerfile` ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `Cython` `Jupyter Notebook`
 
-End-to-end pipeline for a three-tier app (React + Nginx, FastAPI, PostgreSQL on RDS), from commit to a running workload on Kubernetes.
+## Signals
 
-Infrastructure: AWS VPC, EKS, ECR, ALB and SSM Parameter Store, provisioned with Terraform
-CI/CD: GitHub Actions with a self-hosted runner, OIDC authentication to AWS (no long-lived keys), Trivy image scanning, Helm deployments
-Monitoring: Prometheus, Grafana and Alertmanager
-Status: Phase 1 (containerized app and CI) complete; Phase 2 (Terraform ECR, OIDC, VPC, EKS) underway
-📊 Kubernetes Observability: Thanos + Prometheus + Grafana
+<table>
+<tr><td align="center"><b>11</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>34</b><br/><sub>contributions</sub></td></tr>
+</table>
 
-A highly available, long-term metrics platform on AWS EKS (ap-south-1), designed for monitoring distributed sites such as building automation fleets.
+## Projects
 
-Dual Prometheus instances with Thanos sidecars for HA and deduplication
-Store Gateway, Compactor and Query for a global view, with long-term retention in S3
-Grafana dashboards; validated end to end with a 10-point verification suite
-🏢 KNX to AWS IoT Core Pipeline
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=sadha19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163633925%3Fv%3D4" alt="sadha19 projects visual" />
+</p>
 
-A smart building data pipeline from a Python KNX simulator into the cloud.
+## Contact
 
-MQTT into AWS IoT Core, with Device Shadow and Rules Engine routing to DynamoDB
-Flask dashboard for live visibility; infrastructure defined with Terraform
-⚙️ Kubernetes Cluster Operations
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=sadha19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163633925%3Fv%3D4" alt="sadha19 social visual" />
+</p>
 
-Hands-on kubeadm practice on Ubuntu (1 control plane, 3 workers), including a documented v1.34 → v1.35 cluster upgrade.
-
-Show Image
-
-Experience
-
-Technical Support & DevOps Engineer, Digivalet
-
-Monitor and maintain 100 edge servers communicating with home automation systems
-Analyze Java application logs to diagnose incidents and identify root causes
-Coordinate with development teams to resolve customer-impacting issues
-
-Integration Engineer (5+ years)
-
-Designed and commissioned building automation integrations across KNX, Lutron and Control4
-
-Education: Diploma in Electronics and Communication Engineering (2018)
-
-Contact
-
-Show Image
-
-GitHub · LinkedIn
+<a href="https://github.com/sadha19">GitHub</a>
 
 <p align="center"><sub>Sadha sivam · <a href="https://www.gitskins.com/readme-generator?template=community-akshay-kumar-k-887g">Akshay Kumar k</a> template by <a href="https://www.gitskins.com/creators/Akshayk4284">@Akshayk4284</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sadha19">GitSkins</a></sub></p>
