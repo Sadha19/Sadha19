@@ -1,39 +1,91 @@
-## Profile
+Sadha Sivam
+DevOps & Site Reliability Engineer · CKA Certified
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sadha19"><img src="https://www.gitskins.com/api/section/hero?username=sadha19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163633925%3Fv%3D4" alt="sadha19 hero visual" /></a>
-</p>
+Kubernetes · AWS · Terraform · CI/CD · Observability · IoT / Edge Infrastructure
 
-**Sadha sivam** · Backend or systems engineer
+LinkedIn GitHub
 
-## About
+About
 
-Building useful things and learning in public.
+I build and operate reliable infrastructure for distributed systems. My background is in building automation and IoT: 5+ years as an Integration Engineer (KNX, Lutron, Control4), and today I run 100 edge servers that communicate with home automation systems at Digivalet.
 
-- 👥 **0** followers · **0** following
+That experience shapes how I approach DevOps and SRE work: monitoring fleets of remote sites, analyzing application logs to find root causes, and working with development teams to resolve customer-impacting issues quickly.
 
-## Stack
+🔭 Currently building CloudShop, an end-to-end CI/CD platform on AWS EKS
+🎓 Certified Kubernetes Administrator (CKA)
+🎯 Interested in platform engineering, SRE, and IoT/edge infrastructure roles
+Tech Stack
+Area	Tools
+Containers & Orchestration	Show Image Show Image Show Image
+Cloud	Show Image EKS · ECR · VPC · IAM · S3 · Route 53 · IoT Core · DynamoDB
+Infrastructure as Code	Show Image Show Image
+CI/CD	Show Image Show Image Trivy · OIDC
+Observability	Show Image Show Image Thanos · Alertmanager
+Languages & Scripting	Show Image Show Image Java log analysis
+IoT & Protocols	MQTT · KNX · BACnet · Modbus · Lutron · Control4
+Featured Projects
+🛒 CloudShop: CI/CD on AWS EKS (in progress)
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) `Dockerfile` ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `Cython` `Jupyter Notebook`
+A full DevOps pipeline for a three-tier application, from commit to running workload on Kubernetes.
 
-## Signals
+App: React + Nginx frontend, FastAPI backend, PostgreSQL (RDS)
+Infrastructure: AWS VPC, EKS, ECR, ALB and SSM Parameter Store, provisioned with Terraform
+CI/CD: GitHub Actions with a self-hosted runner, OIDC authentication to AWS (no long-lived keys), Trivy image scanning, Helm deployments
+Monitoring: Prometheus, Grafana and Alertmanager
+Status: Phase 1 (containerized app and CI) complete. Phase 2 (Terraform ECR, OIDC, VPC and EKS) underway
 
-<table>
-<tr><td align="center"><b>11</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>34</b><br/><sub>contributions</sub></td></tr>
-</table>
+Terraform EKS GitHub Actions Helm Trivy Prometheus
 
-## Projects
+📊 Kubernetes Observability: Thanos + Prometheus + Grafana
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=sadha19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163633925%3Fv%3D4" alt="sadha19 projects visual" />
-</p>
+A highly available, long-term metrics platform on AWS EKS (ap-south-1), designed around monitoring distributed sites such as building automation fleets.
 
-## Contact
+Dual Prometheus instances with Thanos sidecars for HA and deduplication
+Thanos Store Gateway, Compactor and Query for a global view across instances
+Long-term metric retention in S3, visualized in Grafana
+Validated end to end with a 10-point verification suite
+Includes an architecture diagram and a problem statement in the README
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=sadha19&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163633925%3Fv%3D4" alt="sadha19 social visual" />
-</p>
+Thanos Prometheus Grafana EKS S3
 
-<a href="https://github.com/sadha19">GitHub</a>
+🏢 KNX to AWS IoT Core Pipeline
 
-<p align="center"><sub>Sadha sivam · <a href="https://www.gitskins.com/readme-generator?template=community-akshay-kumar-k-887g">Akshay Kumar k</a> template by <a href="https://www.gitskins.com/creators/Akshayk4284">@Akshayk4284</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sadha19">GitSkins</a></sub></p>
+A smart building data pipeline that takes KNX group-address telegrams from a simulator all the way into the cloud.
+
+Python KNX simulator publishing over MQTT to AWS IoT Core
+Device Shadow for device state, Rules Engine routing into DynamoDB
+Flask dashboard for live visibility
+Infrastructure defined with Terraform
+
+Python MQTT AWS IoT Core DynamoDB Terraform
+
+⚙️ Kubernetes Cluster Operations
+
+Hands-on kubeadm practice on Ubuntu (1 control plane, 3 workers), including a documented v1.34 → v1.35 cluster upgrade.
+
+kubeadm Kubernetes Linux
+
+Professional Experience
+
+Technical Support & DevOps Engineer, Digivalet
+
+Monitor and maintain 100 edge servers communicating with home automation systems
+Analyze Java application logs to diagnose incidents and identify root causes
+Coordinate with development teams to resolve customer-impacting issues
+
+Integration Engineer (5+ years)
+
+Designed and commissioned building automation integrations across KNX, Lutron and Control4
+Certifications & Education
+☸️ Certified Kubernetes Administrator (CKA)
+🎓 Diploma in Electronics and Communication Engineering (2018)
+What I Focus On
+Reliability: monitoring, alerting and root-cause analysis for fleets of remote systems
+Automation: replacing manual operations with Terraform, Ansible and CI/CD pipelines
+Security in the pipeline: OIDC over static credentials, container image scanning
+Observability: metrics that scale beyond a single cluster, with long-term retention
+Let's Connect
+
+I'm open to DevOps, SRE and Platform / IoT Platform Engineering opportunities.
+
+📫 LinkedIn · 💻 GitHub
